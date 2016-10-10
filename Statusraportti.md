@@ -19,10 +19,10 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 - *Totaalisia esteitä
 
-| Osa-alue | Tarkennus  | Hyväksyntä päivä | Kuka hyväksyy | Kuka vastaa  |
+| Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksynyt | Vastuullinen (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
-| Työskentelytilat | Missä tilassa ryhmä toimii | ||
-| Työkalut ja koneet | Millä välineillä työskennellään | ||
+| Työskentelytilat | Missä tilassa ryhmä toimii | x.y.2016 | Ohjaaja + Tiimi | Tiimin vetäjä |
+| Työkalut ja koneet | Millä välineillä työskennellään | Ohjaaja + Tiimi ||
 | Versiohallinta | Tiimillä on selvyys minne tuotos tallennetaan | ||
 | Tehtävien hallinta | Miten työnjakoa hoidetaan |||
 | Kommunikaatio toimeksiantalle | | ||

@@ -17,7 +17,7 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 ### Esteitä
 
-- *Totaalisia esteitä
+*Totaalisia esteitä
 
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksynyt | Vastuullinen (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
@@ -33,6 +33,7 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksyi | Vastaa (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
 | Salassapitosopimus | tarvitaanko? | ||
+| Esiprojektisuunnitelma | tarvitaanko? | | |
 | Esivaatimusmäärittely | | ||
 | Projektisuunnitelma   | ||
 | Esivaatimusmäärittely | | ||

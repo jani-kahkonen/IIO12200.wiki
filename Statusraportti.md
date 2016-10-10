@@ -19,6 +19,10 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 *Totaalisia esteitä
 
+### Katselmoinnit
+
+Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/toimeksiantajan kanssa! Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
+
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksynyt | Vastuullinen (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
 | Työskentelytilat | Missä tilassa ryhmä toimii | x.y.2016 | Ohjaaja + Tiimi | Tiimin vetäjä |

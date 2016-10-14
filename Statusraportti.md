@@ -25,7 +25,7 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksynyt | Vastuullinen (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
-| Työskentelytilat | Missä tilassa ryhmä toimii | x.y.2016 | Ohjaaja + Tiimi | Tiimin vetäjä |
+| Työskentelytilat | Missä tilassa ryhmä toimii D406/3 | x.y.2016 | Ohjaaja + Tiimi | Tiimin vetäjä |
 | Työkalut ja koneet | Millä välineillä työskennellään | Ohjaaja + Tiimi ||
 | Versiohallinta | Tiimillä on selvyys minne tuotos tallennetaan | ||
 | Tehtävien hallinta | Miten työnjakoa hoidetaan |||
@@ -36,15 +36,14 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksyi | Vastaa (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
-| Salassapitosopimus | tarvitaanko? | ||
-| Esiprojektisuunnitelma | tarvitaanko? | | |
-| Esivaatimusmäärittely | | ||
-| Projektisuunnitelma   | ||
-| Esivaatimusmäärittely | | ||
-| Vaatimusmäärittely | | ||
-| Testaussuunnitelma | | ||
-| Julkaisusuunnitelma | | ||
+| Salassapitosopimus | Kyllä | 14.10.2016 | - | Olli |
+| Esiprojektisuunnitelma | Ei | | |
+| Projektisuunnitelma   | Kyllä ||
+| Esivaatimusmäärittely | Ei | ||
+| Vaatimusmäärittely | Kyllä | ||
+| Testaussuunnitelma | Kyllä | ||
+| Julkaisusuunnitelma | Ei | ||
 | Lähdekoodi | | ||
-| Tekninendokumentaati (Arkkitehtuuri+toiminnallinenmäärittely) | | ||
+| Tekninendokumentaati (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | ||
 | Käyttöohje | | ||
 | Oppimispäiväkirja | |  ||

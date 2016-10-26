@@ -5,7 +5,7 @@ This document is a "living"-document, which is updated regularly. The structure 
 
 ## Service/software requirement specification
 
-Document version number 1.3 (Final) 25.4.2016
+Document version number 0.1 25.10.2016
 
 ### Material classification
 
@@ -13,47 +13,47 @@ Public
 
 ### Permission
 
-This document is owned by JAMK University of Applied Sciences.
+This document is owned by JAMK University of Applied Sciences. (Ceriffi?)
 
 ## Introduction
 
   * This document is for specifying the requirements for this project
   * This document is for an online quiz game for nursing students and nurses preparing for IV-test
-  * This is a student project of second year software engineering students in JAMK University of Applied Sciences
+  * This is a student project of third year software engineering students in JAMK University of Applied Sciences
 
 ### Short product description and customer profile
 
-  * Service: An online quiz game for nursing students of all levels and for nurses preparing for an IV-test. The game improves deduction skills, mathematical skills, and the ability to read pharmaceutical information. 
-  * Client story: Nursing students are required to complete multiple courses which consist of pharmaceutical studies. They face the problem of data overflow when introduced to thousands and thousands remedies and effective drug components. Not all students learn by sitting on classes and reading study notes so we were given the assignment of making studying a game like experience. Remedies are limited to most commonly used effective drug components and grouped based on their use.
+  * Service: 
+  * Client story: 
 
 ### Client
 
-  * School of Health and Social Studies of JAMK University of Applied Sciences (Niilo Kuokkanen, Niilo.kuokkanen@jamk.fi)
+  * 
 
 ### Schedule
 
 | Waypoint | Begins | Ends | Sprint | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Course introduction, dividing the class to working groups | 11.1.2016 | 17.1.2016 | S0 |
-| Setting up the the tools for the project, translating documents | 18.1.2016 | 24.1.2016 | S1 |
-| More translation work, customer Q&A  | 25.1.2016 | 31.1.2016 | S2 |
-| Mockup sketch, more documentation (project plan, communication plan etc.), database planning  | 1.2.2016 | 6.2.2016 | S3 |
-| Mockup implementation, requirement specs, project plan and contract  | 7.2.2016 | 14.2.2016 | S4 |
-| Presenting the mockup, collecting feedback for evaluation, preview of the documentation | 15.2.2016 | 21.2.2016 | S5 |
-| Ratifying the contracts and plans (signing the contract with the client), production begins | 22.2.2016 | 28.2.2016 | S6 |
-| Fixing the contract if necessary, working on the project  | 29.2.2016 | 6.3.2016 | S7 |
-| Inviting the client to a meeting, working on the project  | 7.3.2016 | 13.3.2016 | S8 |
-| Executive committee meeting with the client, working of the project  | 14.3.2016 | 20.3.2016 | S9|
-| Working on the project | 21.3.2016 | 27.3.2016 | S10 |
-| Demos and collecting feedback, working on the project  | 28.3.2016 | 3.4.2016 | S11 |
-| Fixing, testing, working on the project  | 4.4.2016 | 10.4.2016 | S12 |
-| Fixing, testing, working on the project  | 11.4.2016 | 17.4.2016 | S13 |
-| Finishing the project and presentation of the project  | 18.4.2016 | 24.4.2016 | S14 |
-| Project presentation, handing the final reports  | 25.4.2016 | 25.4.2016 | S15 |
+| Course introduction, dividing the class to working groups |  | | S0 |
+| Setting up the the tools for the project, translating documents |  | | S1 |
+| More translation work, customer Q&A  |  | | S2 |
+| Mockup sketch, more documentation (project plan, communication plan etc.), database planning  |  |  | S3 |
+| Mockup implementation, requirement specs, project plan and contract  |  |  | S4 |
+| Presenting the mockup, collecting feedback for evaluation, preview of the documentation | |  | S5 |
+| Ratifying the contracts and plans (signing the contract with the client), production begins |  |  | S6 |
+| Fixing the contract if necessary, working on the project  |  | | S7 |
+| Inviting the client to a meeting, working on the project  |  | | S8 |
+| Executive committee meeting with the client, working of the project  |  |  | S9|
+| Working on the project |  |  | S10 |
+| Demos and collecting feedback, working on the project  |  |  | S11 |
+| Fixing, testing, working on the project  |  | | S12 |
+| Fixing, testing, working on the project  |  | | S13 |
+| Finishing the project and presentation of the project  |  | | S14 |
+| Project presentation, handing the final reports  | |  | S15 |
 
 For more:
-* [Gannt Chart] (https://drive.google.com/folderview?id=0B2lyrNivVw3rVDR3OWRuTVh1ckU&usp=sharing)
-* [Sprint backlog] (https://github.com/JAMK-IT/IIZP2010-system-project/wiki/sprint-backlog)
+* [Gannt Chart] (a)
+* [Sprint backlog] (a)
 
 ## Known stakeholders and customers of the service
 
@@ -62,16 +62,14 @@ For more:
 Supervisors :
 
 * Marko ”NarsuMan” Rintamäki, Marko.rintamaki@jamk.fi
-* Paavo Nelimarkka, Paavo.nelimarkka@jamk.fi 
-* Matti Mieskolainen matti.mieskolainen@jamk.fi
 
-Client : Niilo Kuokkanen, Niilo.kuokkanen@jamk.fi
+Client : 
 
 ## Customer Profiles
 
-  * Client 1, Nurse
-  * Client 2, Student
-  * Client 3, Teacher
+  * Client 1,
+  * Client 2,
+  * Client 3
 
 ## Stakeholder map
 
@@ -95,32 +93,32 @@ Software sub-sections/blocks
 
 ## The most important features
 
-  * The most important features: Database, Game (code and logic)
-  * The essential features: Database and the game
+  * The most important features:
+  * The essential features:
 
 ### Feature 1
 
-Quiz-game (code and logic)
-  * Description: A quiz game for nursing students in order to memorize drugs and medical knowledge
-  * Requirements of the feature: The game requires the user to know the following about drugs: side effects, product names, intended use, administration, and conversion calculations
-  * UI-View: [Mockup Model] (https://www.fluidui.com/editor/live/preview/p_fIQE7dpBAkkh3TOQBeByyqNViIChAl0E.1455521312492)
-  * To be noted during testing: The game should be usable for medical students of all levels
+Feature 1
+  * Description:
+  * Requirements of the feature:
+  * UI-View: [Mockup Model] ()
+  * To be noted during testing:
 
 ### Feature 2
 
 Database
-  * Description: A drug database for the game
-  * Requirements of the feature: Most common drugs should be featured
-  * To be noted during testing: That it works as intended
+  * Description:
+  * Requirements of the feature:
+  * To be noted during testing:
  ![](http://student.labranet.jamk.fi/~H9142/projectdisp/dbplan.png)
 
 ## Use-Cases
 
 User story | Actor | 
 ---|---|---
-A nurse that is preparing for an IV-test.  | Nurse |
-As a nursing student, I want to get excellent test grade so I can ask for stipend. | Student |
-As a teacher I want improve my students' knowledge so more students pass my tests. | Teacher |
+ X | X  |
+X  | X  |
+X | X |
 
 ## Risks
 
@@ -135,7 +133,7 @@ As a teacher I want improve my students' knowledge so more students pass my test
 | RISK07 | Customer don't have time to meet | Problems to understand client | V4 | P2 | R8 | - | Try to get a meeting soon as possible |
 | RISK08 | Customer disappears | The funding ends | V5 | P1 | R5 | Project manager | Actively try to have contact with the customer |
 | RISK09 | Workstation breaks | Can't work | V3 | P3 | R9 | Group Member | All work must have backups |
-| RISK10 | Labranet is using too low PHP version | Can't test all functions | V3 | P4 | R12 | All | Functions that PHP 5.3 does not support must be coded and tested somewhere else |
+
 
 
 | Severity | Description |
@@ -206,17 +204,8 @@ Risk Factor (R) (V*P = R)
 
 ## Technologies used on the project
 
-  * Trello
-  * Ganntter
-  * Github
-  * Slack
-  * Whatsapp
-  * Circle CI
-  * Heroku
-  * Doorbell
-  * Commonkey
-  * Zapier
-  * PHP 5.3
+  * 
+
 
 # User interface prototype
 
@@ -232,13 +221,13 @@ Risk Factor (R) (V*P = R)
 
 Functionality and implementation order
 
-  * Feature 2 (Database) - March 2016
-  * Feature 1 (Game) - April 2016
+  * Feature 2 (Feature) - XXX 2016
+  * Feature 1 (Feature) - xxx 2016
 
 # Sources and additional information
 
 * [Requirement specification template](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-pohja.md)
-* [Project Plan](https://github.com/MikPak/Iaso/wiki/Project-plan)
-* [Gannt Chart](https://drive.google.com/folderview?id=0B2lyrNivVw3rVDR3OWRuTVh1ckU&usp=sharing)
-* [FluidUI mockup](https://www.fluidui.com/editor/live/preview/p_fIQE7dpBAkkh3TOQBeByyqNViIChAl0E.1455521312492)
-* [Sprint backlog](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/sprint-backlog)
+* [Project Plan](x)
+* [Gannt Chart](x)
+* [FluidUI mockup](x)
+* [Sprint backlog](x)

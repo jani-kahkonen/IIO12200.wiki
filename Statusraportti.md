@@ -5,11 +5,12 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 ### Tiimin yleistilanne
 
-- Missä mennään yleisesti..
+- Esimäärittelyn hyväksyminen asiakkaalla
 
 ### Edistymisiä
 
-- Onko onnistumisia
+- NDA tehty
+- Esimäärittely tehty
 
 ### Ongelmia
 
@@ -39,9 +40,9 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Salassapitosopimus | Kyllä | 14.10.2016 | - | Olli |
 | Esiprojektisuunnitelma | Ei | | |
 | Projektisuunnitelma   | Kyllä ||
-| Esivaatimusmäärittely | Ei | ||
+| Esivaatimusmäärittely | Kyllä | | Kaikki |
 | Vaatimusmäärittely | Kyllä | ||
-| Testaussuunnitelma | Kyllä | ||
+| Testaussuunnitelma | Kyllä | | |
 | Julkaisusuunnitelma | Ei | ||
 | Lähdekoodi | | ||
 | Tekninendokumentaati (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | ||

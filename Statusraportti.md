@@ -39,8 +39,8 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 |:-:|:-:|:-:|:-:|:-:|
 | Salassapitosopimus | Kyllä | 14.10.2016 | - | Olli |
 | Esiprojektisuunnitelma | Ei | | |
-| Projektisuunnitelma   | Kyllä ||
-| Esivaatimusmäärittely | Kyllä | | Kaikki |
+| Projektisuunnitelma   | Kyllä |||
+| Esivaatimusmäärittely | Kyllä | | | Kaikki |
 | Vaatimusmäärittely | Kyllä | ||
 | Testaussuunnitelma | Kyllä | | |
 | Julkaisusuunnitelma | Ei | ||

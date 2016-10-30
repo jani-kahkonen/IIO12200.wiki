@@ -1,9 +1,11 @@
 
 ## Olli Nissinen
 
-| Week| Time | Tasks |
+| Vko| Aika | Työtehtävä |
 |:----:|:----:|:----:|
-| 41 | 3 h | EXAMPLE; FILL THIS YOURSELF|
+| 41 | 5 h | Ohjelmiston toimintaan tutustuminen |
+| 42 | 0 h | Etätyöskentely viikko |
+| 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus&tutustuminen|
 
 
 ## Matias Skott

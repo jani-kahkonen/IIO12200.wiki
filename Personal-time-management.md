@@ -26,7 +26,9 @@
 
 | Week| Time | Tasks |
 |:----:|:----:|:----:|
-| 41 | 3 h | EXAMPLE; FILL THIS YOURSELF|
+| 41 | 3 h | Ohjelmiston toimintaan tutustuminen |
+| 42 | 0 h | Etätyöskentely viikko |
+| 43 | 2 h | Esimäärittely, ohjelmiston toiminnan testaus&tutustuminen|
 
 ## Kalle Rantala
 

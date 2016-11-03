@@ -50,5 +50,7 @@
 
 | Week| Time | Tasks |
 |:----:|:----:|:----:|
-| 41 | 3 h | EXAMPLE; FILL THIS YOURSELF|
+| 41 | 4 h | Ohjelmiston toimintaan tutustuminen |
+| 42 | 0 h | Etätyöskentelyviikko |
+| 43 | 3 h | Ohjelmiston toiminnan testaus, esimäärittely |
 

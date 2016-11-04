@@ -36,7 +36,9 @@
 
 | Week| Time | Tasks |
 |:----:|:----:|:----:|
-| 41 | 3 h | EXAMPLE; FILL THIS YOURSELF|
+| 41 | 6 h | Tutkivaa testausta |
+| 42 | 2 h | Ohjelmaan toimintalogiikkaan tutustumista |
+| 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus&tutustuminen |
 
 ## Jesse Valjakka
 

@@ -42,9 +42,9 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Projektisuunnitelma   | Kyllä |||
 | Esivaatimusmäärittely | Kyllä | | | Kaikki |
 | Vaatimusmäärittely | Kyllä | ||
-| Testaussuunnitelma | Kyllä | | |
+| Testaussuunnitelma | Kyllä | |Emil |
 | Julkaisusuunnitelma | Ei | ||
 | Lähdekoodi | | ||
-| Tekninendokumentaati (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | ||
+| Tekninendokumentaatio (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | ||
 | Käyttöohje | | ||
 | Oppimispäiväkirja | |  ||

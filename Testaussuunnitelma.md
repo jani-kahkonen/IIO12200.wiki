@@ -28,7 +28,7 @@
 
 ### 2.4 Apuvälineet ja data
 
-## 3. HENKILÖSTÄ- JA KOULUTUSVAATIMUKSET
+## 3. HENKILÖSTÖ- JA KOULUTUSVAATIMUKSET
 
 ### 3.1 Henkilöstö
 

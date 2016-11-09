@@ -6,8 +6,8 @@
 | 41 | 5 h | Ohjelmiston toimintaan tutustuminen |
 | 42 | 0 h | Etätyöskentely viikko |
 | 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus&tutustuminen|
-| 44 | 4 h | Esimäärittely ja sen esittäminen |
-| 45 | - h |  |
+| 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
+| 45 | 6 h | Suunnitelman hahmottelua/töiden organisointia |
 
 
 ## Matias Skott
@@ -35,6 +35,8 @@
 | 41 | 3 h | Ohjelmiston toimintaan tutustuminen |
 | 42 | 0 h | Etätyöskentely viikko |
 | 43 | 2 h | Esimäärittely, ohjelmiston toiminnan testaus&tutustuminen|
+| 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
+| 45 | 5 h | Suunnitelman hahmottelua/töiden organisointia |
 
 ## Kalle Rantala
 
@@ -43,6 +45,8 @@
 | 41 | 6 h | Tutkivaa testausta |
 | 42 | 2 h | Ohjelmaan toimintalogiikkaan tutustumista |
 | 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus&tutustuminen |
+| 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
+| 45 | 5 h | Suunnitelman hahmottelua/töiden organisointia |
 
 ## Jesse Valjakka
 
@@ -51,6 +55,8 @@
 | 41 | 3 h | Ohjelmiston toimintaan tutustuminen |
 | 42 | 0 h | Etätyöskentelyviikko |
 | 43 | 3 h | Esimäärittely |
+| 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
+| 45 | 5 h | Suunnitelman hahmottelua/töiden organisointia |
 
 ## Harri Vastamäki
 

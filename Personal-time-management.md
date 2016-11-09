@@ -6,6 +6,8 @@
 | 41 | 5 h | Ohjelmiston toimintaan tutustuminen |
 | 42 | 0 h | Etätyöskentely viikko |
 | 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus&tutustuminen|
+| 44 | 4 h | Esimäärittely ja sen esittäminen |
+| 45 | - h |  |
 
 
 ## Matias Skott

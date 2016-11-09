@@ -43,8 +43,8 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Esivaatimusmäärittely | Kyllä | | | Kaikki |
 | Vaatimusmäärittely | Kyllä | - | - | Harri |
 | Testaussuunnitelma | Kyllä | || Emil |
-| Julkaisusuunnitelma | Ei | ||
-| Lähdekoodi | | ||
-| Tekninendokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | Kaikki |
-| Käyttöohje | | ||
-| Oppimispäiväkirja | |  ||
+| Julkaisusuunnitelma | Ei | - | - | - |
+| Lähdekoodi | - | - | - | - |
+| Tekninen dokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | | Kaikki |
+| Käyttöohje | Ehkä | - | - | - |
+| Oppimispäiväkirja | Kyllä | - | - | - |

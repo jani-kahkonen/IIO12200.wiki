@@ -35,7 +35,7 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 
 ### Projektidokumentaatio
 
-| Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksyi | Vastaa (Tiimin puolesta)  |
+| Osa-alue | Tarvitaanko | Hyväksyntä päivä | Hyväksyi | Vastaa (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
 | Salassapitosopimus | Kyllä | 14.10.2016 | - | Olli |
 | Esiprojektisuunnitelma | Ei | | |
@@ -45,6 +45,6 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Testaussuunnitelma | Kyllä | || Emil |
 | Julkaisusuunnitelma | Ei | ||
 | Lähdekoodi | | ||
-| Tekninendokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | ||
+| Tekninendokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | Kaikki |
 | Käyttöohje | | ||
 | Oppimispäiväkirja | |  ||

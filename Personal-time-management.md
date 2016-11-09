@@ -23,7 +23,9 @@
 |:----:|:----:|:----:|
 | 41 | 4 h | Ohjelmiston toimintaan tutustuminen |
 | 42 | 0 h | Etätyöskentely viikko |
-| 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus ja tutustuminen|
+| 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus ja tutustuminen |
+| 44 | 3 h | Esimäärittely ja sen esittäminen |
+| 45 | - h | Esimäärittely, ohjelmiston toiminnan testaus ja tutustuminen |
 
 
 ## Jani Kähkönen

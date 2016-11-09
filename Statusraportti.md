@@ -45,6 +45,6 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Testaussuunnitelma | Kyllä | || Emil |
 | Julkaisusuunnitelma | Ei | ||
 | Lähdekoodi | | ||
-| Tekninendokumentaatio (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | ||
+| Tekninendokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | ||
 | Käyttöohje | | ||
 | Oppimispäiväkirja | |  ||

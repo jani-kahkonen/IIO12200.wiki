@@ -65,4 +65,6 @@
 | 41 | 4 h | Ohjelmiston toimintaan tutustuminen |
 | 42 | 0 h | Etätyöskentelyviikko |
 | 43 | 3 h | Ohjelmiston toiminnan testaus, esimäärittely |
+| 44 | 3 h | Esimäärittely |
+| 45 | 7 h | Vaatimusmäärittely |
 

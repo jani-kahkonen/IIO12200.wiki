@@ -25,7 +25,7 @@
 | 42 | 0 h | Etätyöskentely viikko |
 | 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus ja tutustuminen |
 | 44 | 3 h | Esimäärittely ja sen esittäminen |
-| 45 | - h | Töiden delegointi, tilannekatsaus (Keskiviikko 2h) |
+| 45 | 3 h | Töiden delegointi, tilannekatsaus |
 
 
 ## Jani Kähkönen

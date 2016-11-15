@@ -1,24 +1,26 @@
 ### Statusraportti
 
-Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-alueet ryhmä on suorittanut. 
-Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyväksyvä osapuolta pitää myös informoida ja tarvittaessa järjestää katselmointitilaisuus. Tärkeintä on, että alla olevat vaiheet saadaan täyttymään. (Jos projektissa ei koeta tarvetta joillekkin alla olevista voidaan ne kuitata yhdessä ohjaajan ja tilaajan kanssa)
-
 ### Tiimin yleistilanne
-
-- Esimäärittelyn hyväksyminen asiakkaalla
-
-### Edistymisiä
 
 - NDA tehty
 - Esimäärittely tehty
+- Projekti sopimus ja sen liitteet työn alla
+
+### Edistymisiä
+
+- Riskienhallintasuunnitelma tekeillä
+- Vaatimusmäärittely tekeillä
+- Testaussuunnitelma tekeillä
+- Vaatimusmääritteky tekeillä
+- Proton mockupin suunnittelua
 
 ### Ongelmia
 
-- Onko ongelmia
+- Ei
 
 ### Esteitä
 
-*Totaalisia esteitä
+- Ei 
 
 ### Katselmoinnit
 
@@ -27,10 +29,10 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksynyt | Vastuullinen (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
 | Työskentelytilat | Missä tilassa ryhmä toimii D406/3 | x.y.2016 | Ohjaaja + Tiimi | Tiimin vetäjä |
-| Työkalut ja koneet | Millä välineillä työskennellään | Ohjaaja + Tiimi ||
+| Työkalut ja koneet | C#, Dropbox, Dokkari, JavaScript, HTML | Ohjaaja + Tiimi ||
 | Versiohallinta | Tiimillä on selvyys minne tuotos tallennetaan | ||
-| Tehtävien hallinta | Miten työnjakoa hoidetaan |||
-| Kommunikaatio toimeksiantalle | | ||
+| Tehtävien hallinta | Tiimin vetäjä jakaa |||
+| Kommunikaatio toimeksiantalle | WhatsApp | ||
 
 
 ### Projektidokumentaatio
@@ -40,10 +42,11 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Salassapitosopimus | Kyllä | 14.10.2016 | - | Olli |
 | Esiprojektisuunnitelma | Ei | | |
 | Projektisuunnitelma   | Kyllä | - | - | Matias |
-| Esivaatimusmäärittely | Kyllä | | | Kaikki |
+| Esivaatimusmäärittely | Kyllä | 4.11.2016 | | Kaikki |
 | Vaatimusmäärittely | Kyllä | - | - | Harri |
 | Testaussuunnitelma | Kyllä | || Emil |
 | Julkaisusuunnitelma | Ei | - | - | - |
+| Riskienhallintasuunnitelma | Kyllä | - | - | Jesse |
 | Lähdekoodi | - | - | - | - |
 | Tekninen dokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | | Kaikki |
 | Käyttöohje | Ehkä | - | - | - |

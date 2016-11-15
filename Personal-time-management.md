@@ -8,6 +8,7 @@
 | 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus&tutustuminen|
 | 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
 | 45 | 6 h | Suunnitelman hahmottelua/töiden organisointia |
+| 46 | 2 h | Organisointia |
 
 
 ## Matias Skott

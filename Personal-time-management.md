@@ -27,7 +27,7 @@
 | 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus ja tutustuminen |
 | 44 | 3 h | Esimäärittely ja sen esittäminen |
 | 45 | 3 h | Töiden delegointi, tilannekatsaus |
-| 46 | 6 h | Organisointia, testaussuunnitelma |
+| 46 | 7 h | Organisointia, testaussuunnitelma |
 
 
 ## Jani Kähkönen

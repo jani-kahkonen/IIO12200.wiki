@@ -50,7 +50,7 @@
 | 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus&tutustuminen |
 | 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
 | 45 | 5 h | Suunnitelman hahmottelua/töiden organisointia |
-| 46 | 6 h | Sunnittelu, mockup |
+| 46 | 6 h | Suunnittelu, mockup |
 
 ## Jesse Valjakka
 

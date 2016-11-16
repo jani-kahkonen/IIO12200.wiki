@@ -12,7 +12,6 @@
 - Riskienhallintasuunnitelma tekeillä
 - Vaatimusmäärittely valmis
 - Testaussuunnitelma tekeillä
-- Vaatimusmäärittely valmis
 - Proton mockupin suunnittelua
 
 ### Ongelmia

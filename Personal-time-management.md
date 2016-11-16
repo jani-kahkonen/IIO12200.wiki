@@ -13,7 +13,7 @@
 
 ## Matias Skott
 
-| Week| Time | Tasks |
+| Vko| Aika | Työtehtävä |
 |:----:|:----:|:----:|
 | 41 | 3 h | EXAMPLE; FILL THIS YOURSELF|
 
@@ -31,7 +31,7 @@
 
 ## Jani Kähkönen
 
-| Week| Time | Tasks |
+| Vko| Aika | Työtehtävä |
 |:----:|:----:|:----:|
 | 41 | 3 h | Ohjelmiston toimintaan tutustuminen |
 | 42 | 0 h | Etätyöskentely viikko |
@@ -41,7 +41,7 @@
 
 ## Kalle Rantala
 
-| Week| Time | Tasks |
+| Vko| Aika | Työtehtävä |
 |:----:|:----:|:----:|
 | 41 | 6 h | Tutkivaa testausta |
 | 42 | 2 h | Ohjelmaan toimintalogiikkaan tutustumista |
@@ -51,7 +51,7 @@
 
 ## Jesse Valjakka
 
-| Week| Time | Tasks |
+| Vko| Aika | Työtehtävä |
 |:----:|:----:|:----:|
 | 41 | 3 h | Ohjelmiston toimintaan tutustuminen |
 | 42 | 0 h | Etätyöskentelyviikko |
@@ -61,7 +61,7 @@
 
 ## Harri Vastamäki
 
-| Week| Time | Tasks |
+| Vko| Aika | Työtehtävä |
 |:----:|:----:|:----:|
 | 41 | 4 h | Ohjelmiston toimintaan tutustuminen |
 | 42 | 0 h | Etätyöskentelyviikko |

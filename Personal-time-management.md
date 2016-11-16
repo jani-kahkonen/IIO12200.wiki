@@ -27,7 +27,7 @@
 | 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus ja tutustuminen |
 | 44 | 3 h | Esimäärittely ja sen esittäminen |
 | 45 | 3 h | Töiden delegointi, tilannekatsaus |
-| 46 | 6 h | Organisointia |
+| 46 | 6 h | Organisointia, testaussuunnitelma |
 
 
 ## Jani Kähkönen
@@ -39,7 +39,7 @@
 | 43 | 2 h | Esimäärittely, ohjelmiston toiminnan testaus&tutustuminen|
 | 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
 | 45 | 5 h | Suunnitelman hahmottelua/töiden organisointia |
-| 46 | 6 h | Organisointia |
+| 46 | 6 h | Suunnittelu |
 
 ## Kalle Rantala
 
@@ -50,7 +50,7 @@
 | 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus&tutustuminen |
 | 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
 | 45 | 5 h | Suunnitelman hahmottelua/töiden organisointia |
-| 46 | 6 h | Organisointia |
+| 46 | 6 h | Sunnittelu, mockup |
 
 ## Jesse Valjakka
 
@@ -61,7 +61,7 @@
 | 43 | 3 h | Esimäärittely |
 | 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
 | 45 | 5 h | Suunnitelman hahmottelua/töiden organisointia |
-| 46 | 6 h | Organisointia |
+| 46 | 6 h | Riskianalyysi |
 
 ## Harri Vastamäki
 
@@ -72,5 +72,5 @@
 | 43 | 3 h | Ohjelmiston toiminnan testaus, esimäärittely |
 | 44 | 3 h | Esimäärittely |
 | 45 | 7 h | Vaatimusmäärittely |
-| 46 | 6 h | Organisointia |
+| 46 | 6 h | Organisointia, riskianalyysi |
 

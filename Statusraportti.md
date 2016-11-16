@@ -6,10 +6,11 @@
 - Esimäärittely tehty
 - Projekti sopimus ja sen liitteet työn alla
 - Vaatimusmäärittely valmis
+- Riskienhallintasuunnitelma valmis
 
 ### Edistymisiä
 
-- Riskienhallintasuunnitelma tekeillä
+- Riskienhallintasuunnitelma valmis
 - Vaatimusmäärittely valmis
 - Testaussuunnitelma tekeillä
 - Proton mockupin suunnittelua

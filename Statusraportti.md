@@ -4,7 +4,7 @@
 
 - NDA tehty
 - Esimäärittely tehty
-- Projekti sopimus ja sen liitteet työn alla
+- Projekti sopimus valmis
 - Vaatimusmäärittely valmis
 - Riskienhallintasuunnitelma valmis
 
@@ -12,6 +12,7 @@
 
 - Riskienhallintasuunnitelma valmis
 - Vaatimusmäärittely valmis
+- Projektisopimus valmis
 - Testaussuunnitelma tekeillä
 - Proton mockupin suunnittelua
 

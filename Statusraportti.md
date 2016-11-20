@@ -11,6 +11,7 @@
 ### Edistymisiä
 
 - Riskienhallintasuunnitelma valmis
+- Projektisuunnitelma tekeillä
 - Vaatimusmäärittely valmis
 - Projektisopimus valmiina
 - Testaussuunnitelma tekeillä

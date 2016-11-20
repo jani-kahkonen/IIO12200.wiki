@@ -15,7 +15,13 @@
 
 | Vko| Aika | Työtehtävä |
 |:----:|:----:|:----:|
-| 41 | 3 h | EXAMPLE; FILL THIS YOURSELF|
+| 41 | 5 h | Asiakkaaseen ja ohjelmistoon tutustuminen|
+| 42 | 2 h | Etätyöviikko, ohjelman testailua ja tutustumista|
+| 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus&tutustuminen|
+| 44 | 5 h | Esimäärittelyn kirjoittaminen, palaveri ja palaverin muistiinpanot ja jakaminen|
+| 45 | 2 h | Jatkon suunnittelua, tilannekatsaus ja projektisopimuksen kirjoittaminen|
+| 46 | 6 h | Jatkon suunnittelua, projektisopimuksen kirjoittaminen ja kääntäminen|
+
 
 
 ## Emil Gusgård

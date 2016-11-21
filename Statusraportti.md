@@ -40,15 +40,18 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 
 ### Projektidokumentaatio
 
-| Osa-alue | Tarvitaanko | Hyväksyntä päivä | Hyväksyi | Vastaa (Tiimin puolesta)  |
+| Osa-alue | Tarvitaanko | Hyväksyntä päivä | Hyväksyi | Vastuuhenkilö (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
 | Salassapitosopimus | Kyllä | 14.10.2016 | - | Olli |
-| Esiprojektisuunnitelma | Ei | | |
-| Projektisuunnitelma   | Kyllä | - | - | Matias |
+| Aikataulu gantt-chart | Kyllä | - | - | Olli |
+| Esiprojektisuunnitelma | Ei | - | - |
+| Projektisopimus | Kyllä | - | - | Matias |
+| Projektisuunnitelma   | Kyllä | - | - | Jesse |
 | Esivaatimusmäärittely | Kyllä | 4.11.2016 | | Kaikki |
 | Vaatimusmäärittely | Kyllä | - | - | Harri |
+| MockUp | Kyllä | - | - | Kalle |
+| Prototyypin suunnittelu | Kyllä | - | - | Jani | 
 | Testaussuunnitelma | Kyllä | || Emil |
-| Julkaisusuunnitelma | Ei | - | - | - |
 | Riskienhallintasuunnitelma | Kyllä | - | - | Jesse |
 | Lähdekoodi | - | - | - | - |
 | Tekninen dokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | | Kaikki |

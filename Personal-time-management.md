@@ -69,6 +69,7 @@
 | 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
 | 45 | 5 h | Suunnitelman hahmottelua/töiden organisointia |
 | 46 | 6 h | Riskianalyysi |
+| 47 | 2 h | Projektisuunnitelman tekoa |
 
 ## Harri Vastamäki
 

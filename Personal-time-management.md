@@ -9,6 +9,7 @@
 | 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
 | 45 | 6 h | Suunnitelman hahmottelua/töiden organisointia |
 | 46 | 9 h | Organisointia, Aikataulutusta ja Asiakkaan kanssa sopimista |
+| 47 | 3 h | Asiakkaan kanssa aikatauluista sopimista, dokumentointia |
 
 
 ## Matias Skott

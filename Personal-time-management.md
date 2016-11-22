@@ -9,7 +9,7 @@
 | 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
 | 45 | 6 h | Suunnitelman hahmottelua/töiden organisointia |
 | 46 | 9 h | Organisointia, Aikataulutusta ja Asiakkaan kanssa sopimista |
-| 47 | 3 h | Asiakkaan kanssa aikatauluista sopimista, dokumentointia |
+| 47 | 4 h | Asiakkaan kanssa aikatauluista sopimista, dokumentointia |
 
 
 ## Matias Skott
@@ -22,20 +22,6 @@
 | 44 | 5 h | Esimäärittelyn kirjoittaminen, palaveri ja palaverin muistiinpanot ja jakaminen|
 | 45 | 2 h | Jatkon suunnittelua, tilannekatsaus ja projektisopimuksen kirjoittaminen|
 | 46 | 6 h | Jatkon suunnittelua, projektisopimuksen kirjoittaminen ja kääntäminen|
-
-
-
-## Emil Gusgård
-
-| Vko| Aika | Työtehtävä |
-|:----:|:----:|:----:|
-| 41 | 4 h | Ohjelmiston toimintaan tutustuminen |
-| 42 | 0 h | Etätyöskentely viikko |
-| 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus ja tutustuminen |
-| 44 | 3 h | Esimäärittely ja sen esittäminen |
-| 45 | 3 h | Töiden delegointi, tilannekatsaus |
-| 46 | 6 h | Organisointia, testaussuunnitelma |
-
 
 ## Jani Kähkönen
 

@@ -19,11 +19,11 @@
 
 ### Ongelmia
 
-- Ei
+- Yksi ryhmänjäsen lopetti
 
 ### Esteitä
 
-- Ei 
+- Ei aiheuta esteitä suuren ryhmäkoon vuoksi
 
 ### Katselmoinnit
 
@@ -51,7 +51,7 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Vaatimusmäärittely | Kyllä | - | - | Harri |
 | MockUp | Kyllä | - | - | Kalle |
 | Prototyypin suunnittelu | Kyllä | - | - | Jani | 
-| Testaussuunnitelma | Kyllä | || Emil |
+| Testaussuunnitelma | Kyllä | || - |
 | Riskienhallintasuunnitelma | Kyllä | - | - | Jesse |
 | Lähdekoodi | - | - | - | - |
 | Tekninen dokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | | Kaikki |

@@ -55,7 +55,7 @@
 | 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
 | 45 | 5 h | Suunnitelman hahmottelua/töiden organisointia |
 | 46 | 6 h | Riskianalyysi |
-| 47 | 2 h | Projektisuunnitelman tekoa |
+| 47 | 5 h | Projektisuunnitelman tekoa, Asiakastapaaminen |
 
 ## Harri Vastamäki
 
@@ -67,4 +67,5 @@
 | 44 | 3 h | Esimäärittely |
 | 45 | 7 h | Vaatimusmäärittely |
 | 46 | 6 h | Organisointia, riskianalyysi |
+| 47 | 7 h | Testaus-suunnitelma, dokumentointi, asiakastapaaminen |
 

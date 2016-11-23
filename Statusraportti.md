@@ -1,21 +1,18 @@
-### Statusraportti
+### Statusraportti VKO 47
 
 ### Tiimin yleistilanne
 
 - NDA tehty
 - Esimäärittely tehty
-- Projektisopimus valmiina
 - Vaatimusmäärittely valmis
 - Riskienhallintasuunnitelma valmis
+- Projektisopimus allekirjoitettua ja valmiina suunnittelemaan enemmän
 
 ### Edistymisiä
 
-- Riskienhallintasuunnitelma valmis
-- Projektisuunnitelma tekeillä
-- Vaatimusmäärittely valmis
-- Projektisopimus valmiina
+- Projektisopimus allekirjoitettu
 - Testaussuunnitelma tekeillä
-- Proton mockupin suunnittelua
+- Proton mockup valmis
 
 ### Ongelmia
 
@@ -57,3 +54,18 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Tekninen dokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | | Kaikki |
 | Käyttöohje | Ehkä | - | - | - |
 | Oppimispäiväkirja | Kyllä | - | - | - |
+
+###Statusraportti VKO 46
+
+### Edistymisiä
+
+- Riskienhallintasuunnitelma valmis
+- Projektisuunnitelma tekeillä
+- Vaatimusmäärittely valmis
+- Projektisopimus valmiina
+- Testaussuunnitelma tekeillä
+- Proton mockupin suunnittelua
+
+### Ongelmia/Esteitä
+
+- Ei

@@ -51,7 +51,7 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Vaatimusmäärittely | Kyllä | 23.11.2016 | - | Harri |
 | MockUp | Kyllä | 23.11.2016 | - | Kalle |
 | Prototyypin suunnittelu | Kyllä | - | - | Jani | 
-| Testaussuunnitelma | Kyllä | -  | - | - |
+| Testaussuunnitelma | Kyllä | -  | - | Harri |
 | Riskienhallintasuunnitelma | Kyllä | 23.11.2016 | - | Jesse |
 | Lähdekoodi | - | - | - | - |
 | Tekninen dokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | | Kaikki |

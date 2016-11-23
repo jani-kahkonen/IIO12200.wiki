@@ -44,6 +44,7 @@
 | 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
 | 45 | 5 h | Suunnitelman hahmottelua/töiden organisointia |
 | 46 | 6 h | Suunnittelu, mockup |
+| 47 | 6 h | Suunnittelua, asiakastapaaminen |
 
 ## Jesse Valjakka
 

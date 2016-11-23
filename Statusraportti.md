@@ -33,7 +33,8 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 |:-:|:-:|:-:|:-:|:-:|
 | Työskentelytilat | Missä tilassa ryhmä toimii D406/3 | x.y.2016 | Ohjaaja + Tiimi | Tiimin vetäjä |
 | Työkalut ja koneet | C#, Dropbox, Dokkari, JavaScript, HTML | Ohjaaja + Tiimi ||
-| Versiohallinta | Tiimillä on selvyys minne tuotos tallennetaan | ||
+| Projektin dokumentointi | Dropbox ja lakiasioiden järjestyessä Dokkari | | |
+| Versiohallinta | Github | ||
 | Tehtävien hallinta | Tiimin vetäjä jakaa |||
 | Kommunikaatio toimeksiantalle | WhatsApp | ||
 
@@ -43,16 +44,15 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Osa-alue | Tarvitaanko | Hyväksyntä päivä | Hyväksyi | Vastuuhenkilö (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
 | Salassapitosopimus | Kyllä | 14.10.2016 | - | Olli |
-| Aikataulu gantt-chart | Kyllä | - | - | Olli |
-| Esiprojektisuunnitelma | Ei | - | - |
-| Projektisopimus | Kyllä | - | - | Matias |
+| Aikataulu gantt-chart | Kyllä | 23.11.2016 | - | Olli |
+| Projektisopimus | Kyllä | 23.11.2016 | - | Matias, Olli |
 | Projektisuunnitelma   | Kyllä | - | - | Jesse |
 | Esivaatimusmäärittely | Kyllä | 4.11.2016 | | Kaikki |
-| Vaatimusmäärittely | Kyllä | - | - | Harri |
-| MockUp | Kyllä | - | - | Kalle |
+| Vaatimusmäärittely | Kyllä | 23.11.2016 | - | Harri |
+| MockUp | Kyllä | 23.11.2016 | - | Kalle |
 | Prototyypin suunnittelu | Kyllä | - | - | Jani | 
-| Testaussuunnitelma | Kyllä | || - |
-| Riskienhallintasuunnitelma | Kyllä | - | - | Jesse |
+| Testaussuunnitelma | Kyllä | -  | - | - |
+| Riskienhallintasuunnitelma | Kyllä | 23.11.2016 | - | Jesse |
 | Lähdekoodi | - | - | - | - |
 | Tekninen dokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | | Kaikki |
 | Käyttöohje | Ehkä | - | - | - |

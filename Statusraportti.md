@@ -14,6 +14,11 @@
 - Testaussuunnitelma tekeillä
 - Proton mockup valmis
 
+### Tulossa
+
+- Mockupin suunnittelut mob/tab/desk 2 hengen ryhmissä
+- jokainen ryhmä tuottaa käyttäjä tapauksia 5 kpl
+
 ### Ongelmia
 
 - Yksi ryhmänjäsen lopetti

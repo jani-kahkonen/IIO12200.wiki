@@ -21,7 +21,7 @@
 
 ### Ongelmia
 
-- Yksi ryhmänjäsen lopetti
+- Yksi ryhmänjäsen lopetti, hallinnassa.
 
 ### Esteitä
 

@@ -10,8 +10,8 @@
 | 45 | 6 h | Suunnitelman hahmottelua/töiden organisointia |
 | 46 | 9 h | Organisointia, Aikataulutusta ja Asiakkaan kanssa sopimista |
 | 47 | 11 h | Asiakkaan kanssa aikatauluista sopimista, dokumentointia, suunnittelua |
-| 48 | - | - |
-| Total | 38/270 h | - |
+| 48 | 8h | Mockuppeja, projektikatsaus, usecase |
+| Total | 46/270 h | - |
 
 
 ## Matias Skott
@@ -23,7 +23,8 @@
 | 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus&tutustuminen|
 | 44 | 5 h | Esimäärittelyn kirjoittaminen, palaveri ja palaverin muistiinpanot ja jakaminen|
 | 45 | 2 h | Jatkon suunnittelua, tilannekatsaus ja projektisopimuksen kirjoittaminen|
-| 46 | 6 h | Jatkon suunnittelua, projektisopimuksen kirjoittaminen ja kääntäminen|
+| 46 | 8 h | Jatkon suunnittelua, projektisopimuksen kirjoittaminen ja kääntäminen|
+| Total | 28/270 h | - |
 
 ## Jani Kähkönen
 
@@ -35,6 +36,9 @@
 | 44 | 4 h | Esimäärittely ja sen esittäminen, palaveri |
 | 45 | 5 h | Suunnitelman hahmottelua/töiden organisointia |
 | 46 | 6 h | Suunnittelu |
+| 47 | 6 h | Palaveri, suunnittelua |
+| 48 | 5h | Mockup, usecase |
+| Total | 31/270 h | - |
 
 ## Kalle Rantala
 
@@ -47,6 +51,8 @@
 | 45 | 5 h | Suunnitelman hahmottelua/töiden organisointia |
 | 46 | 6 h | Suunnittelu, mockup |
 | 47 | 6 h | Suunnittelua, asiakastapaaminen |
+| 48 | 7 h | Mockup, usecase |
+| Total | 39/270 h | - |
 
 ## Jesse Valjakka
 
@@ -59,6 +65,8 @@
 | 45 | 5 h | Suunnitelman hahmottelua/töiden organisointia |
 | 46 | 6 h | Riskianalyysi |
 | 47 | 5 h | Projektisuunnitelman tekoa, Asiakastapaaminen |
+| 48 | 4 h | mockup, usecase |
+| Total | 30/270 h | - |
 
 ## Harri Vastamäki
 
@@ -70,5 +78,6 @@
 | 44 | 3 h | Esimäärittely |
 | 45 | 7 h | Vaatimusmäärittely |
 | 46 | 6 h | Organisointia, riskianalyysi |
-| 47 | 7 h | Testaus-suunnitelma, dokumentointi, asiakastapaaminen |
+| 47 | 9 h | Testaus-suunnitelma, dokumentointi, asiakastapaaminen |
+| Total | 32/270 h | - |
 

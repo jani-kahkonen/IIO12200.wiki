@@ -1,4 +1,4 @@
-### Statusraportti VKO 47
+### Statusraportti VKO 48
 
 ### Tiimin yleistilanne
 
@@ -7,25 +7,28 @@
 - Vaatimusmäärittely valmis
 - Riskienhallintasuunnitelma valmis
 - Projektisopimus allekirjoitettua ja valmiina suunnittelemaan enemmän
+- Proton mockupit ja käyttötapaukset tehty
+- Projektisopimus allekirjoitettu
 
 ### Edistymisiä
 
-- Projektisopimus allekirjoitettu
-- Testaussuunnitelma tekeillä
+- Testaussuunnitelma edistyy
 - Proton mockup valmis
+- usecaset tehty
+- Tarkennusta proton ohjeistuksessa
 
 ### Tulossa
 
-- Mockupin suunnittelut mob/tab/desk 2 hengen ryhmissä
-- jokainen ryhmä tuottaa käyttäjä tapauksia 5 kpl
+ - Palaveri jonka jälkeen tiedetään enemmän
+ - Tarkempaa suunnittelua
 
 ### Ongelmia
 
-- Yksi ryhmänjäsen lopetti, hallinnassa.
+- Ei
 
 ### Esteitä
 
-- Ei aiheuta esteitä suuren ryhmäkoon vuoksi
+- Ei
 
 ### Katselmoinnit
 
@@ -59,6 +62,18 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Tekninen dokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | | Kaikki |
 | Käyttöohje | Ehkä | - | - | - |
 | Oppimispäiväkirja | Kyllä | - | - | - |
+
+### Statusraportti VKO 47
+
+### Edistymisiä
+
+- Projektisopimus allekirjoitettu
+- Testaussuunnitelma tekeillä
+- Proton mockup valmis
+
+### Ongelmia/Esteitä
+
+- Yksi ryhmänjäsen lopetti, hallinnassa. Ei aiheuta esteitä suuren ryhmäkoon vuoksi
 
 ###Statusraportti VKO 46
 

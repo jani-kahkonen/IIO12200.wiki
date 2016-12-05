@@ -23,8 +23,10 @@
 | 43 | 3 h | Esimäärittely, ohjelmiston toiminnan testaus&tutustuminen|
 | 44 | 5 h | Esimäärittelyn kirjoittaminen, palaveri ja palaverin muistiinpanot ja jakaminen|
 | 45 | 2 h | Jatkon suunnittelua, tilannekatsaus ja projektisopimuksen kirjoittaminen|
-| 46 | 8 h | Jatkon suunnittelua, projektisopimuksen kirjoittaminen ja kääntäminen|
-| Total | 28/270 h | - |
+| 46 | 9 h | Jatkon suunnittelua, projektisopimuksen kirjoittaminen ja kääntäminen|
+| 47 | 8 h | Palaveri, suunnittelua, muistiinpanoja|
+| 48 | 4 h | Mockupin suunnittelua ja tekoa|
+| Total | 40/270 h | - |
 
 ## Jani Kähkönen
 

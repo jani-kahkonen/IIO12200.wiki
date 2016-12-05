@@ -54,7 +54,7 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Projektisuunnitelma   | Kyllä | - | - | Jesse |
 | Esivaatimusmäärittely | Kyllä | 4.11.2016 | | Kaikki |
 | Vaatimusmäärittely | Kyllä | 23.11.2016 | - | Harri |
-| MockUp | Kyllä | 23.11.2016 | - | Kalle |
+| MockUp | Kyllä | - | - | Kalle |
 | Prototyypin suunnittelu | Kyllä | - | - | Jani | 
 | Testaussuunnitelma | Kyllä | -  | - | Harri |
 | Riskienhallintasuunnitelma | Kyllä | 23.11.2016 | - | Jesse |

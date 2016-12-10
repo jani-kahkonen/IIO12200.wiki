@@ -12,6 +12,7 @@
 ### Edistymisiä
 
 - Tiedetään tarkemmin mitä tehdään
+- Palvelun tarkempaa analysointia
 
 ### Tulossa
 

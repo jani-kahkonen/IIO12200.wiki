@@ -41,7 +41,7 @@
 | 46 | 6 h | Suunnittelu |
 | 47 | 6 h | Palaveri, suunnittelua |
 | 48 | 5h | Mockup, usecase |
-| 49 | 10h | palaveri, palvelun analysointi |
+| 49 | 10h | Palaveri, palvelun analysointi |
 | Total | 41/270 h | - |
 
 ## Kalle Rantala

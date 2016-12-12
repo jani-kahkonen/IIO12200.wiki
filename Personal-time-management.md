@@ -82,6 +82,7 @@
 | 44 | 3 h | Esimäärittely |
 | 45 | 7 h | Vaatimusmäärittely |
 | 46 | 6 h | Organisointia, riskianalyysi |
-| 47 | 9 h | Testaus-suunnitelma, dokumentointi, asiakastapaaminen |
-| Total | 32/270 h | - |
+| 47 | 9 h | Testaussuunnitelma, dokumentointi, asiakastapaaminen |
+| 48 | 4 h | Testaussuunnitelma, palaveri |
+| Total | 36/270 h | - |
 

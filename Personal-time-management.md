@@ -56,7 +56,8 @@
 | 46 | 6 h | Suunnittelu, mockup |
 | 47 | 6 h | Suunnittelua, asiakastapaaminen |
 | 48 | 7 h | Mockup, usecase |
-| Total | 39/270 h | - |
+| 49 | 7 h | Palaveri, palvelun analysointi |
+| Total | 46/270 h | - |
 
 ## Jesse Valjakka
 

@@ -86,5 +86,6 @@
 | 46 | 6 h | Organisointia, riskianalyysi |
 | 47 | 9 h | Testaussuunnitelma, dokumentointi, asiakastapaaminen |
 | 48 | 4 h | Testaussuunnitelma, palaveri |
-| Total | 36/270 h | - |
+| 49 | 10 h | Palvelun analyysi, palaveri |
+| Total | 46/270 h | - |
 

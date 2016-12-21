@@ -8,16 +8,15 @@
 - Riskienhallintasuunnitelma valmis
 - Projektisopimus allekirjoitettu
 - Ensimmäiset mockupit
+- Käytettävyys analyysi valmis
 
 ### Edistymisiä
 
-- Tiedetään tarkemmin mitä tehdään
-- Palvelun tarkempaa analysointia
+- 
 
 ### Tulossa
 
- - Uusi testaus kierros ja tarkka raportointi havaituista ongelmakohdista ja puutteista
- - Proton mockup (menee uusiksi tarkemman raportin pohjalta)
+ - Palaveri käytettävyysraportin&kehitysehdotusten pohjalta
 
 ### Ongelmia
 

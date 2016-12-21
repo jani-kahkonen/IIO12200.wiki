@@ -1,4 +1,4 @@
-### Statusraportti VKO 49
+### Statusraportti VKO 51
 
 ### Tiimin yleistilanne
 
@@ -59,6 +59,27 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Tekninen dokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | | Kaikki |
 | Käyttöohje | Ehkä | - | - | - |
 | Oppimispäiväkirja | Kyllä | - | - | - |
+
+### Statusraportti VKO 50
+
+### Edistymisiä 
+
+- Käytettävyys analyysi ja kehittämis ehdotukset yhdistetty ja dokumentoitu
+
+### Ongelmia/Esteitä
+
+- Ei
+
+### Statusraportti VKO 49
+
+### Edistymisiä
+
+- Käytettävyys analyysi ja kehittämis ehdotukset erinäkökulmista
+- Kommunikaatio on parantunut
+
+### Ongelmia/Esteitä
+
+- Ei
 
 ### Statusraportti VKO 48
 

@@ -12,7 +12,9 @@
 | 47 | 11 h | Asiakkaan kanssa aikatauluista sopimista, dokumentointia, suunnittelua |
 | 48 | 9h | Mockuppeja, projektikatsaus, usecase, palaveri |
 | 49 | 10h | Leadermeet, palaverit, palvelun analysointia |
-| Total | 57/270 h | - |
+| 50 | 8h | palaveri, palvelun analysointi raportin kokoaminen |
+| 51 | 4h | Suunnittelua ja aikataulutusta |
+| Total | 69/270 h | - |
 
 
 ## Matias Skott

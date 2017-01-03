@@ -14,7 +14,9 @@
 | 49 | 10h | Leadermeet, palaverit, palvelun analysointia |
 | 50 | 8h | palaveri, palvelun analysointi raportin kokoaminen |
 | 51 | 4h | Suunnittelua ja aikataulutusta |
-| Total | 69/270 h | - |
+| 52 | 1h | Analyysipohja |
+| 1 | 2h | Löydettyjen kehitysideoiden täyttäminen analyysipohjaan |
+| Total | 72/270 h | - |
 
 
 ## Matias Skott

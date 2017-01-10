@@ -1,4 +1,4 @@
-### Statusraportti VKO 51
+### Statusraportti VKO 1
 
 ### Tiimin yleistilanne
 
@@ -9,10 +9,11 @@
 - Projektisopimus allekirjoitettu
 - Ensimmäiset mockupit
 - Käytettävyys analyysi valmis
+- Analyysi sivustosta
 
 ### Edistymisiä
 
-- 
+- Tarkka analyysi parannuskohteista
 
 ### Tulossa
 

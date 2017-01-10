@@ -13,11 +13,11 @@
 
 ### Edistymisiä
 
-- Tarkka analyysi parannuskohteista
+- 
 
 ### Tulossa
 
- - Palaveri käytettävyysraportin&kehitysehdotusten pohjalta
+ - Palaveri analyysiin liittyen ja parannuskohteista
 
 ### Ongelmia
 

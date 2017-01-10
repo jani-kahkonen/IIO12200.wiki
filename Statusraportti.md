@@ -1,4 +1,4 @@
-### Statusraportti VKO 1
+### Statusraportti VKO 2
 
 ### Tiimin yleistilanne
 
@@ -60,7 +60,7 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Käyttöohje | Ehkä | - | - | - |
 | Oppimispäiväkirja | Kyllä | - | - | - |
 
-### Statusraportti VKO 1
+### Statusraportti VKO 2
 ### Edistymisiä
 - Toimitettu asiakkaalle tarkka analyysi parannuskohteista
 

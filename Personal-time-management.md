@@ -16,7 +16,8 @@
 | 51 | 4h | Suunnittelua ja aikataulutusta |
 | 52 | 1h | Analyysipohja |
 | 1 | 12h | Dokumentinhallinnan kehitysehdotus raportti |
-| Total | 82/270 h | - |
+| 2 | 2h | Projektin hallintaa |
+| Total | 84/270 h | - |
 
 
 ## Matias Skott

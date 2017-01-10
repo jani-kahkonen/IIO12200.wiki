@@ -45,9 +45,14 @@
 | 45 | 5 h | Suunnitelman hahmottelua/töiden organisointia |
 | 46 | 6 h | Suunnittelu |
 | 47 | 6 h | Palaveri, suunnittelua |
-| 48 | 5h | Mockup, usecase |
-| 49 | 10h | Palaveri, palvelun analysointi |
-| Total | 41/270 h | - |
+| 48 | 5 h | Mockup, usecase |
+| 49 | 10 h | Palaveri, palvelun analysointi |
+| 50 | 5 h | Palaveri, palvelun analysointi |
+| 51 | 0 h | Joululoma |
+| 52 | 0 h | Joululoma |
+| 01 | 4 h | Suunnittelu |
+| 02 | x h | Tietokannat |
+| Total | 50/270 h | - |
 
 ## Kalle Rantala
 

@@ -60,6 +60,10 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Käyttöohje | Ehkä | - | - | - |
 | Oppimispäiväkirja | Kyllä | - | - | - |
 
+### Statusraportti VKO 1
+### Edistymisiä
+- Toimitettu asiakkaalle tarkka analyysi parannuskohteista
+
 ### Statusraportti VKO 50
 
 ### Edistymisiä 

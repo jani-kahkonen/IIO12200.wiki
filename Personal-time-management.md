@@ -16,8 +16,8 @@
 | 51 | 4h | Suunnittelua ja aikataulutusta |
 | 52 | 1h | Analyysipohja |
 | 1 | 12h | Dokumentinhallinnan kehitysehdotus raportti |
-| 2 | 6h | Projektin hallintaa(organisointi, tehtyjen dokumenttien tarkistamista yms.), palaverit |
-| Total | 88/270 h | - |
+| 2 | 8h | Projektin hallintaa, palaverit, Käytettyjen teknologioiden tutkimista |
+| Total | 90/270 h | - |
 
 
 ## Matias Skott

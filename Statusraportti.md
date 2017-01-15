@@ -9,19 +9,26 @@
 - Projektisopimus allekirjoitettu
 - Ensimmäiset mockupit
 - Käytettävyys analyysi valmis
-- Analyysi sivustosta
+- Analyysi sivustosta hyväksytty
 
 ### Edistymisiä
 
-- 
+- Dokumentin hallinnan analyysin ja toteutettavien ominaisuuksien hyväksyminen
+- Uusien elementtien visualisointia ja toteutustavan suunnittelua
+- Demoympäristön päätös tulossa ensiviikolla toimeksiantajan puolesta
+- RobotFramework pystytys & alustava valmistelu(key tiedosto yms.) demo ympäristöön
 
 ### Tulossa
 
- - Palaveri analyysiin liittyen ja parannuskohteista
+ - Palaveri tulossa demoympäristön päätöksestä ja käytännöistä
+ - Koodaamisen aloittaminen
+ - Visualisoinnin viimeisteleminen uusille ominaisuuksille
+ - Käyttöohje Dokkari.fi palvelulle
 
 ### Ongelmia
 
-- Ei
+- Demoympäristön päätös vieläkin kesken
+- Tarvittaisiin oma-aloitteisuutta työskentelyssä
 
 ### Esteitä
 

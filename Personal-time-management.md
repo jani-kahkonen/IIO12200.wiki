@@ -99,5 +99,7 @@
 | 47 | 9 h | Testaussuunnitelma, dokumentointi, asiakastapaaminen |
 | 48 | 4 h | Testaussuunnitelma, palaveri |
 | 49 | 10 h | Palvelun analyysi, palaveri |
-| Total | 46/270 h | - |
+| 50 | 5 h | Palvelun analyysin kokoaminen, palaveri |
+| 02 | 9 h | Käyttöohje, testausteknologiaan tutustuminen |
+| Total | 60/270 h | - |
 

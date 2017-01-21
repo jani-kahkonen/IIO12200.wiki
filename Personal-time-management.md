@@ -32,8 +32,14 @@
 | 46 | 9 h | Jatkon suunnittelua, projektisopimuksen kirjoittaminen ja kääntäminen|
 | 47 | 8 h | Palaveri, suunnittelua, muistiinpanoja|
 | 48 | 5 h | Mockupin suunnittelua ja tekoa|
-| 49 | 7 h | Palvelun ja sen UI:n analysointia|
-| Total | 48/270 h | - |
+| 49 | 8 h | Palvelun ja sen UI:n analysointia|
+| 50 | 4 h | palaveri, palvelun analysointi raportin kokoaminen |
+| 51 | 4 h | Suunnittelua ja aikataulutusta |
+| 52 | 2 h | Sivun testailua |
+| 1 | 3 h | Dokumentinhallinnan  UI:n suunnittelua |
+| 2 | 6 h | Projektin wikin hallintaa, GUI:n suunnittelua desktopille|
+| 3 | 6 h | Projektin wikin hallintaa, GUI:n suunnittelua ja mockupin toteutusta|
+| Total | 72/270 h | - |
 
 ## Jani Kähkönen
 

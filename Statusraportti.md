@@ -1,4 +1,4 @@
-### Statusraportti VKO 2
+### Statusraportti VKO 3
 
 ### Tiimin yleistilanne
 
@@ -17,7 +17,7 @@
 - Uusien elementtien visualisointia ja toteutustavan suunnittelua
 - Demoympäristön päätös tulossa ensiviikolla toimeksiantajan puolesta
 - RobotFramework pystytys & alustava valmistelu(key tiedosto yms.) demo ympäristöön
-
+- UI-Mockupit eri laitteille työn alla
 ### Tulossa
 
  - Palaveri tulossa demoympäristön päätöksestä ja käytännöistä
@@ -66,6 +66,17 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Tekninen dokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | | Kaikki |
 | Käyttöohje | Ehkä | - | - | - |
 | Oppimispäiväkirja | Kyllä | - | - | - |
+
+
+
+### Statusraportti VKO 2
+### Edistymisiä
+- Palaverien sopimista (Demoympäristö)
+- Analyysin hyväksyttäminen asiakkaalla
+- Tabletti / Desktop / Puhelin-mockupit aluillaan
+- Robot Framework setup
+### Ongelmia
+- Ei
 
 ### Statusraportti VKO 1
 ### Edistymisiä

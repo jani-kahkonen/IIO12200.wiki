@@ -17,7 +17,8 @@
 | 52 | 1h | Analyysipohja |
 | 1 | 12h | Dokumentinhallinnan kehitysehdotus raportti |
 | 2 | 8h | Projektin hallintaa, palaverit, Käytettyjen teknologioiden tutkimista |
-| Total | 90/270 h | - |
+| 3 | 16h | Tiedoston siirto proto, palaveri, teknologia tutkimusta |
+| Total | 106/270 h | - |
 
 
 ## Matias Skott

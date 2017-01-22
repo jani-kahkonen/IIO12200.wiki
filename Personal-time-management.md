@@ -60,8 +60,8 @@
 | 52 | 0 h | Joululoma |
 | 01 | 8 h | Suunnittelu |
 | 02 | 12 h | Suunnittelu, palaveri |
-| 03 | 18 h | Haku, palaveri |
-| Total | 82/270 h | - |
+| 03 | 23 h | Haku, palaveri |
+| Total | 87/270 h | - |
 
 ## Kalle Rantala
 

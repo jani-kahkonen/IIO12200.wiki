@@ -77,8 +77,9 @@
 | 48 | 7 h | Mockup, usecase |
 | 49 | 7 h | Palaveri, palvelun analysointi |
 | 50 | 3h | Palaveri, palvelun analysointi -raportin kokoaminen |
-| 2 | 15h | Testiympäristön pystytystä |
-| Total | 64/270 h | - |
+| 2 | 16h | Testiympäristön pystytystä, palaveri |
+| 3 | 11h | Testiympäristön pystytystä, palaveri |
+| Total | 76/270 h | - |
 
 ## Jesse Valjakka
 

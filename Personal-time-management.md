@@ -92,7 +92,12 @@
 | 46 | 6 h | Riskianalyysi |
 | 47 | 5 h | Projektisuunnitelman tekoa, Asiakastapaaminen |
 | 48 | 4 h | mockup, usecase |
-| Total | 30/270 h | - |
+| 49 | 6 h | palaveri, palvelun analysointi |
+| 50 | 6 h | palaveri, palvelun analysointi |
+| 51 | 6 h | Käytettäviin teknologioihin tutustumista |
+| 2 | 6 h | Käytettäviin teknologioihin tutustumista |
+| 3 | 6 h | Projektisuunnitelman viimeistelyä, Teknologioihin tutustumista |
+| Total | 60/270 h | - |
 
 ## Harri Vastamäki
 

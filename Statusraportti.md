@@ -64,7 +64,7 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Riskienhallintasuunnitelma | Kyllä | 23.11.2016 | - | Jesse |
 | Lähdekoodi | - | - | - | - |
 | Tekninen dokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | | Kaikki |
-| Käyttöohje | Ehkä | - | - | - |
+| Käyttöohje | Kyllä | - | - | Harri |
 | Oppimispäiväkirja | Kyllä | - | - | - |
 
 

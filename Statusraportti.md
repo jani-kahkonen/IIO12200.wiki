@@ -1,4 +1,4 @@
-### Statusraportti VKO 3
+### Statusraportti VKO 4
 
 ### Tiimin yleistilanne
 
@@ -10,25 +10,22 @@
 - Ensimmäiset mockupit
 - Käytettävyys analyysi valmis
 - Analyysi sivustosta hyväksytty
+- Saatiin ympäristö asiakkaalta
+- 2/11 Kehitysehdotuksista tehtynä
 
 ### Edistymisiä
 
-- Dokumentin hallinnan analyysin ja toteutettavien ominaisuuksien hyväksyminen
-- Uusien elementtien visualisointia ja toteutustavan suunnittelua
-- Demoympäristön päätös tulossa ensiviikolla toimeksiantajan puolesta
-- RobotFramework pystytys & alustava valmistelu(key tiedosto yms.) demo ympäristöön
-- UI-Mockupit eri laitteille työn alla
+- ...
+
 ### Tulossa
 
- - Palaveri tulossa demoympäristön päätöksestä ja käytännöistä
- - Koodaamisen aloittaminen
+ - Koodaus jatkuu
  - Visualisoinnin viimeisteleminen uusille ominaisuuksille
  - Käyttöohje Dokkari.fi palvelulle
 
 ### Ongelmia
 
-- Demoympäristön päätös vieläkin kesken
-- Tarvittaisiin oma-aloitteisuutta työskentelyssä
+- Ei
 
 ### Esteitä
 
@@ -47,7 +44,6 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Tehtävien hallinta | Tiimin vetäjä jakaa |||
 | Kommunikaatio toimeksiantalle | WhatsApp | ||
 
-
 ### Projektidokumentaatio
 
 | Osa-alue | Tarvitaanko | Hyväksyntä päivä | Hyväksyi | Vastuuhenkilö (Tiimin puolesta)  |
@@ -62,12 +58,27 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Prototyypin suunnittelu | Kyllä | - | - | Jani | 
 | Testaussuunnitelma | Kyllä | -  | - | Harri |
 | Riskienhallintasuunnitelma | Kyllä | 23.11.2016 | - | Jesse |
-| Lähdekoodi | - | - | - | - |
+| Lähdekoodi | Kyllä | 23.1.2017 | - | Olli |
 | Tekninen dokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | | Kaikki |
 | Käyttöohje | Kyllä | - | - | Harri |
 | Oppimispäiväkirja | Kyllä | - | - | - |
 
+### Statusraportti VKO 3
+### Edistymisiä
 
+- Dokumentin hallinnan analyysin ja toteutettavien ominaisuuksien hyväksyminen
+- Uusien elementtien visualisointia ja toteutustavan suunnittelua
+- Demoympäristön päätös tulossa ensiviikolla toimeksiantajan puolesta
+- RobotFramework pystytys & alustava valmistelu(key tiedosto yms.) demo ympäristöön
+- UI-Mockupit eri laitteille työn alla
+- 2/11 Korjauskehotuksista tehtynä
+- Saatiin ympäristö asiakkaalta
+- Kerkesimme tekemään muutaman prototyypin raakileen, jonka jälkeen asiakas päätti että integroimme suoraan järjestelmään
+
+### Ongelmia
+
+- Demoympäristön päätös vieläkin kesken
+- Tarvittaisiin oma-aloitteisuutta työskentelyssä
 
 ### Statusraportti VKO 2
 ### Edistymisiä

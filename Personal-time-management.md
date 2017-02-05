@@ -19,8 +19,8 @@
 | 2 | 8h | Projektin hallintaa, palaverit, Käytettyjen teknologioiden tutkimista |
 | 3 | 20h | Tiedoston siirto proto(c# ok)(ajax versio aloitettu), palaveri, teknologia tutkimusta |
 | 4 | 23h | Palaveri, Mapas check, Ympäristön pystytys(ongelmia), Ohjelman rakenteeseen tutustuminen, Parin listatun virheen korjaaminen |
-| 5 | 10h | Koodaamista |
-| Total | 143/270 h | - |
+| 5 | 14h | Koodaamista |
+| Total | 147/270 h | - |
 
 
 ## Matias Skott

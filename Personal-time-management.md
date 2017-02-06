@@ -83,7 +83,9 @@
 | 50 | 3h | Palaveri, palvelun analysointi -raportin kokoaminen |
 | 2 | 16h | Testiympäristön pystytystä, palaveri |
 | 3 | 11h | Testiympäristön pystytystä, palaveri |
-| Total | 76/270 h | - |
+| 4 | 17h | Palaveri, Mapas check, testien kirjoittamista, testiympäristön viilailua |
+| 4 | 18h | Testien kirjoittamista, testiympäristön viilailua, testiongelmien selvittelyä |
+| Total | 111/270 h | - |
 
 ## Jesse Valjakka
 

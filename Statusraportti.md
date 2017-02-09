@@ -1,4 +1,4 @@
-### Statusraportti VKO 4
+### Statusraportti VKO 6
 
 ### Tiimin yleistilanne
 
@@ -8,20 +8,22 @@
 - Riskienhallintasuunnitelma valmis
 - Projektisopimus allekirjoitettu
 - Ensimmäiset mockupit
-- Käytettävyys analyysi valmis
+- Käytettävyysanalyysi valmis
 - Analyysi sivustosta hyväksytty
 - Saatiin ympäristö asiakkaalta
 - 2/11 Kehitysehdotuksista tehtynä
 
 ### Edistymisiä
 
-- ...
+- Komponentteja valmistuu
+- Testiympäristö ja Robot-setuppi edistyy
 
 ### Tulossa
 
  - Koodaus jatkuu
  - Visualisoinnin viimeisteleminen uusille ominaisuuksille
  - Käyttöohje Dokkari.fi palvelulle
+ - Tekninen dokumentaatio
 
 ### Ongelmia
 
@@ -62,6 +64,21 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Tekninen dokumentaatio ja rakenne kuvaus (Arkkitehtuuri+toiminnallinenmäärittely) | Kyllä | | | Kaikki |
 | Käyttöohje | Kyllä | - | - | Harri |
 | Oppimispäiväkirja | Kyllä | - | - | - |
+
+### Statusraportti VKO 5
+### Edistymisiä
+- Koodikomponentteja saatu valmiiksi
+- Testiympäristö saatu aikalailla solidiksi
+### Ongelmia
+- Yksi hajonnut kovalevy jolla oli UI-mockupit
+
+### Statusraportti VKO 4
+### Edistymisiä
+- Koodit saatu rullaamaan
+- Testiympäristö saatu asiakkaalta
+### Ongelmia
+-
+
 
 ### Statusraportti VKO 3
 ### Edistymisiä

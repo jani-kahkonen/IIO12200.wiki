@@ -39,10 +39,10 @@
 | 50 | 4 h | palaveri, palvelun analysointi raportin kokoaminen |
 | 51 | 4 h | Suunnittelua ja aikataulutusta |
 | 52 | 2 h | Sivun testailua |
-| 1 | 3 h | Dokumentinhallinnan  UI:n suunnittelua |
-| 2 | 6 h | Projektin wikin hallintaa, GUI:n suunnittelua desktopille|
-| 3 | 6 h | Projektin wikin hallintaa, GUI:n suunnittelua ja mockupin toteutusta|
-| Total | 72/270 h | - |
+| 1 | 5 h | Dokumentinhallinnan  UI:n suunnittelua |
+| 2 | 9 h | Projektin wikin hallintaa, GUI:n suunnittelua desktopille|
+| 3 | 14 h | Projektin wikin hallintaa, GUI:n suunnittelua ja mockupin toteutusta|
+| Total | 85/270 h | - |
 
 ## Jani Kähkönen
 

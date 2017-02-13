@@ -123,5 +123,8 @@
 | 50 | 5 h | Palvelun analyysin kokoaminen, palaveri |
 | 02 | 11 h | Käyttöohje, testausteknologiaan tutustuminen |
 | 03 | 9 h | Käyttöohje |
-| Total | 71/270 h | - |
+| 04 | 19 h | Palaveri, Mapas check, dokumentointi |
+| 05 | 18 h | Testiympäristöön tutustuminen, dokumentointi |
+| 06 | 10 h | Loppudokumentin aloitus |
+| Total | 118/270 h | - |
 

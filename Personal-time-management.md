@@ -20,8 +20,9 @@
 | 3 | 20h | Tiedoston siirto proto(c# ok)(ajax versio aloitettu), palaveri, teknologia tutkimusta |
 | 4 | 23h | Palaveri, Mapas check, Ympäristön pystytys(ongelmia), Ohjelman rakenteeseen tutustuminen, Parin listatun virheen korjaaminen |
 | 5 | 14h | Koodaamista |
-| 6 | 6h | Parin listatun virheen korjaaminen |
-| Total | 153/270 h | - |
+| 6 | 10h | Parin listatun virheen korjaaminen |
+| 7 | 6h | Testausta ja virheiden korjaamista | 
+| Total | 163/270 h | - |
 
 
 ## Matias Skott

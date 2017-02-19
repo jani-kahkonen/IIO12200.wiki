@@ -21,8 +21,8 @@
 | 4 | 23h | Palaveri, Mapas check, Ympäristön pystytys(ongelmia), Ohjelman rakenteeseen tutustuminen, Parin listatun virheen korjaaminen |
 | 5 | 14h | Koodaamista |
 | 6 | 10h | Parin listatun virheen korjaaminen |
-| 7 | 6h | Testausta ja virheiden korjaamista | 
-| Total | 163/270 h | - |
+| 7 | 12h | Testausta ja virheiden korjaamista, virheiden etsintää UX ideointia | 
+| Total | 169/270 h | - |
 
 
 ## Matias Skott

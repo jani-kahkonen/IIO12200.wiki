@@ -67,9 +67,9 @@
 | 03 | 23 h | Suunnittelu, palaveri |
 | 04 | 25 h | Palaveri, Mapas check, Ympäristön pystytys |
 | 05 | 42 h | Koodaus |
-| 06 | 40 h | Koodaus, Palaveri |
+| 06 | 30 h | Koodaus, Palaveri |
 | 07 | 30 h | Koodaus |
-| Total | 224/270 h | - |
+| Total | 214/270 h | - |
 
 ## Kalle Rantala
 

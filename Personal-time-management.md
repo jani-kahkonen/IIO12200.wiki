@@ -23,7 +23,8 @@
 | 6 | 10h | Parin listatun virheen korjaaminen |
 | 7 | 22h | Testausta ja virheiden korjaamista, virheiden etsintää UX ideointia, mobiili näkymää |
 | 8 | 10h | Palaveri, loppukatselmointi info, oppimisraportin kirjoittamiseta |
-| Total | 189/270 h | - |
+| 9 | 4h | Loppukatselmoinnin sumplimista, UX | 
+| Total | 193/270 h | - |
 
 
 ## Matias Skott

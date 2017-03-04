@@ -71,8 +71,8 @@
 | 05 | 42 h | Koodaus |
 | 06 | 30 h | Koodaus, Palaveri |
 | 07 | 30 h | Koodaus |
-| 08 | 70 h | Koodaus |
-| 09 | 30 h | Koodaus |
+| 08 | 60 h | Koodaus |
+| 09 | 40 h | Koodaus |
 | Total | 314/270 h | - |
 
 ## Kalle Rantala

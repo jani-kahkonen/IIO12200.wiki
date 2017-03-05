@@ -1,4 +1,4 @@
-### Statusraportti VKO 6
+### Statusraportti VKO 9
 
 ### Tiimin yleistilanne
 
@@ -11,19 +11,19 @@
 - Käytettävyysanalyysi valmis
 - Analyysi sivustosta hyväksytty
 - Saatiin ympäristö asiakkaalta
-- 2/11 Kehitysehdotuksista tehtynä
+- Valtaosa kehitysehdotuksista tehtynä
+- Loppukatselmointi sovittu
 
 ### Edistymisiä
 
 - Komponentteja valmistuu
-- Testiympäristö ja Robot-setuppi edistyy
+- Jatkuvaa testausta ja muutosten integrointia
 
 ### Tulossa
 
  - Koodaus jatkuu
  - Visualisoinnin viimeisteleminen uusille ominaisuuksille
  - Käyttöohje Dokkari.fi palvelulle
- - Tekninen dokumentaatio
 
 ### Ongelmia
 
@@ -65,6 +65,32 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Käyttöohje | Kyllä | - | - | Harri |
 | Oppimispäiväkirja | Kyllä | - | - | - |
 
+
+### Statusraportti VKO 9
+### Edistymisiä
+- Valtaosa komponenteista bueno
+- Testiympäristö bueno
+- Asiakkaan kanssa vuorovaikutusta
+- Viimeisiä siloituksia ja hiontaa
+
+### Statusraportti VKO 8
+### Edistymisiä
+- Komponentteja valmistuu tiuhaa tahtia
+- Testiympäristö bueno
+- Käyttöohjeet bueno
+- Asiakkaan kanssa vuorovaikutusta
+
+### Statusraportti VKO 7
+### Edistymisiä
+- Komponentteja valmistuu
+- Testaus jatkuu kehityksen lomassa
+- Asiakkaan kanssa vuorovaikutusta
+
+### Statusraportti VKO 6
+### Edistymisiä
+- Komponentteja valmistuu tiuhaa tahtia
+- Testiympäristö bueno
+- Asiakkaan kanssa vuorovaikutusta
 ### Statusraportti VKO 5
 ### Edistymisiä
 - Koodikomponentteja saatu valmiiksi

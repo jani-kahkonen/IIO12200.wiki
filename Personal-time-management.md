@@ -74,7 +74,8 @@
 | 07 | 30 h | Koodaus |
 | 08 | 60 h | Koodaus |
 | 09 | 40 h | Koodaus |
-| Total | 314/270 h | - |
+| 09 | 10 h | Viimeistely |
+| Total | 324/270 h | - |
 
 ## Kalle Rantala
 

@@ -24,8 +24,8 @@
 | 7 | 22h | Testausta ja virheiden korjaamista, virheiden etsintää UX ideointia, mobiili näkymää |
 | 8 | 10h | Palaveri, loppukatselmointi info, oppimisraportin kirjoittamiseta |
 | 9 | 18h | Loppukatselmoinnin sumplimista, UX, oppimisraportin kirjoitusta | 
-| 10 | 8h | Organisointia, UX , raportin kirjoittaista |
-| Total | 215/270 h | - |
+| 10 | 14h | Organisointia, UX , raportin kirjoittaista |
+| Total | 221/270 h | - |
 
 
 ## Matias Skott

@@ -44,18 +44,18 @@
 | 50 | 4 h | palaveri, palvelun analysointi raportin kokoaminen |
 | 51 | 6 h | Suunnittelua ja aikataulutusta |
 | 52 | 5 h | Sivun testailua |
-| 1 | 16 h | Dokumentinhallinnan  UI:n suunnittelua |
-| 2 | 17 h | Projektin wikin hallintaa, GUI:n suunnittelua desktopille|
-| 3 | 25 h | Projektin wikin hallintaa, GUI:n suunnittelua ja mockupin toteutusta|
-| 4 | 22 h | Dokumentinhallinnan  UI:n suunnittelua, Projektin päivittelyä |
-| 5 | 26 h | UX-suunnittelua, projektin päivittelyä |
-| 6 | 28 h | Testausta, UX-suunnittelua ja projektin päivittely |
+| 1 | 14 h | Dokumentinhallinnan  UI:n suunnittelua |
+| 2 | 15 h | Projektin wikin hallintaa, GUI:n suunnittelua desktopille|
+| 3 | 23 h | Projektin wikin hallintaa, GUI:n suunnittelua ja mockupin toteutusta|
+| 4 | 20 h | Dokumentinhallinnan  UI:n suunnittelua, Projektin päivittelyä |
+| 5 | 21 h | UX-suunnittelua, projektin päivittelyä |
+| 6 | 23 h | Testausta, UX-suunnittelua ja projektin päivittely |
 | 6 | 0 | VAIHTO-OPISKELU ALKAA |
 | 7 | 20 h | Projektin päivittelyä ja sivuston tutkimista,UX, talviloma |
 | 8 | 9 h | Projektin päivittelyä ja hiontaa |
 | 9 | 9 h | Projektin päivittelyä ja tilannekatsausta |
 | 10 | 12 h | Projektin päivittelyä ja tilannekatsausta |
-| Total | 246/270 h | - |
+| Total | 222/270 h | - |
 
 ## Jani Kähkönen
 

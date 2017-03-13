@@ -1,4 +1,4 @@
-### Statusraportti VKO 9
+### Statusraportti VKO 10
 
 ### Tiimin yleistilanne
 
@@ -16,12 +16,13 @@
 
 ### Edistymisiä
 
-- Komponentteja valmistuu
+- Viimehetken kiillotusta ja hiomista
 - Jatkuvaa testausta ja muutosten integrointia
 
 ### Tulossa
 
  - Koodaus jatkuu
+ - Loppukatselmointi sovittu
  - Visualisoinnin viimeisteleminen uusille ominaisuuksille
  - Käyttöohje Dokkari.fi palvelulle
 

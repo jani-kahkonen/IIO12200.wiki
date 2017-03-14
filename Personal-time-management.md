@@ -142,6 +142,10 @@
 | 03 | 9 h | Käyttöohje |
 | 04 | 19 h | Palaveri, Mapas check, dokumentointi |
 | 05 | 18 h | Testiympäristöön tutustuminen, dokumentointi |
-| 06 | 10 h | Loppudokumentin aloitus |
-| Total | 118/270 h | - |
+| 06 | 10 h | Loppuraportin aloitus |
+| 07 | 35 h | Loppuraportti, esittelyvideo |
+| 08 | 12 h | Palaveri, Oppimisraportin aloitus |
+| 09 | 25 h | Loppuraportti, oppimisraportti |
+| 10 | 30 h | Esittelyvideon muokkaus, loppuraportti, oppimisraportti |
+| Total | 225/270 h | - |
 

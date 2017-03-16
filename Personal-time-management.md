@@ -99,12 +99,17 @@
 | 47 | 6 h | Suunnittelua, asiakastapaaminen |
 | 48 | 7 h | Mockup, usecase |
 | 49 | 7 h | Palaveri, palvelun analysointi |
-| 50 | 3h | Palaveri, palvelun analysointi -raportin kokoaminen |
-| 2 | 16h | Testiympäristön pystytystä, palaveri |
-| 3 | 11h | Testiympäristön pystytystä, palaveri |
-| 4 | 17h | Palaveri, Mapas check, testien kirjoittamista, testiympäristön viilailua |
-| 5 | 18h | Testien kirjoittamista, testiympäristön viilailua, testiongelmien selvittelyä |
-| Total | 111/270 h | - |
+| 50 | 3 h | Palaveri, palvelun analysointi -raportin kokoaminen |
+| 2 | 16 h | Testiympäristön pystytystä, palaveri |
+| 3 | 11 h | Testiympäristön pystytystä, palaveri |
+| 4 | 17 h | Palaveri, Mapas check, testien kirjoittamista, testiympäristön viilailua |
+| 5 | 18 h | Testien kirjoittamista, testiympäristön viilailua, testiongelmien selvittelyä |
+| 6 | 7 h | Testausta |
+| 7 | 6 h | Testausta |
+| 8 | 10 h | Palaveri, testausta |
+| 9 | 7 h | Testausta |
+| 10 | 5 h | Testausta |
+| Total | 146/270 h | - |
 
 ## Jesse Valjakka
 
